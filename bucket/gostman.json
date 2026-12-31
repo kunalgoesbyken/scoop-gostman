@@ -1,12 +1,12 @@
 {
-    "version": "1.36.0",
+    "version": "1.37.0",
     "description": "API client for REST, GraphQL, gRPC and WebSocket that you, your CI and your coding agent share. No account.",
     "homepage": "https://github.com/kunalgoesbyken/gostman",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kunalgoesbyken/gostman/releases/download/v1.36.0/Gostman-windows-amd64-portable.exe#/Gostman.exe",
-            "hash": "d6f7657275aa394f96ee3c4dd76463304022875c0659554b8875cedd53b34208"
+            "url": "https://github.com/kunalgoesbyken/gostman/releases/download/v1.37.0/Gostman-windows-amd64-portable.exe#/Gostman.exe",
+            "hash": "643ce38941bdbf9bd6bdbbce5cdb155563566cd7a2a100ce22599d77dfb77ab3"
         }
     },
     "shortcuts": [

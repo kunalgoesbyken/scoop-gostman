@@ -1,12 +1,12 @@
 {
-    "version": "1.36.0",
+    "version": "1.37.0",
     "description": "Gostman command line: run collections in CI, send requests, mock, capture, and serve an MCP server for coding agents.",
     "homepage": "https://github.com/kunalgoesbyken/gostman",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kunalgoesbyken/gostman/releases/download/v1.36.0/gostman-cli-windows-amd64.zip",
-            "hash": "31269c5eb0f5ac1adba336731ff2f207aa6a43e7d1fd9669ef9fb48e01de5d47"
+            "url": "https://github.com/kunalgoesbyken/gostman/releases/download/v1.37.0/gostman-cli-windows-amd64.zip",
+            "hash": "2343c4c501ccf10aaafbad5396b70fd9dcdf31481ee35ca683a0bb9d0182495e"
         }
     },
     "bin": "gostman.exe",
